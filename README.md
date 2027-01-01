@@ -11,7 +11,7 @@ Since October 2025 I have worked as an Android Developer at Aumnatic Systems on 
 - [Anveshak AI](https://github.com/Prathamesh2640/Anveshak-AI): describe what you want in English, Hindi or Hinglish and get the few best sources, summarised with verified quotes, or a clear "not found". Open web app and API with no login, under Apache-2.0. It runs on my development machine and is not deployed yet.
 - [Custodian](https://github.com/Prathamesh2640/Custodian): drive cleaner for Windows, in Python and PySide6, with 36 guided cleaning procedures. It re-checks every path right before deleting and refuses system folders, user profiles and junctions. [Download the latest release](https://github.com/Prathamesh2640/Custodian/releases/latest).
 - [Savepoint](https://savepoint-prathamesh.vercel.app/demo): private vault for links, notes and logins. The browser encrypts everything before it is saved to Google Drive. The code is private; the public demo uses made-up items and stores nothing.
-- [Publications.](https://github.com/Prathamesh2640/Publications.): co-authored paper on an irrigation valve controller that predicts crop water need from sensor data, presented at IC-JSPMNTC 2024, Pune.
+- Publications: co-authored paper on an irrigation valve controller that predicts crop water need from sensor data, presented at IC-JSPMNTC 2024, Pune.
 
 ## Tools I work with
 
